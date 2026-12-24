@@ -11,8 +11,7 @@ public class Diamondstar {
 		int left=0;
 		int right=0;
 		for(int i=1;i<=row;i++) {
-			int gap=row-i;
-			for(int j=1;j<=gap;j++) {
+			for(int j=1;j<=row-i;j++) {
 				System.out.print(" ");
 			}
 			if(i==1) {
@@ -33,6 +32,7 @@ public class Diamondstar {
 			        
 			    }
 			    else {
+			    	
 			    	System.out.print("*");
 			    }
 			}
