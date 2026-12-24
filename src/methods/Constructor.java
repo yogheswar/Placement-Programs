@@ -5,7 +5,7 @@ class Cgpa{
 		this.cgpa=cgpa;
 	}
 	void display() {
-		System.out.print(cgpa);
+		System.out.println(cgpa);
 	}
 }
 public class Constructor {
@@ -16,15 +16,25 @@ public class Constructor {
 		this.name=name1;
 		this.reg=reg;
 		this.dept=dept;
-		System.out.println(name);
-		System.out.println(reg);
-		System.out.println(dept);
+	}
+	Constructor(){
+		
+	}
+	void display() {
+		System.out.println(this.name);
+		System.out.println(this.reg);
+		System.out.println(this.dept);
 	}
 	
 	public static void main(String[] args) {
 		Constructor obj=new Constructor("Yoghes",711724163,"IT");
 		Cgpa cgpa=new Cgpa(8.5);
 		cgpa.display();
+		Constructor dup=new Constructor();
+		dup.name=obj.name;
+		dup.reg=obj.reg;
+		dup.dept=obj.dept;
+		obj.display();
+		dup.display();
 	}
-
 }
