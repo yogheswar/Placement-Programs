@@ -1,7 +1,7 @@
 package oops;
 class Bank{
-	String name;
-	int bal;
+	private String name;
+	private int bal;
 	public void setname(String name) {
 		this.name=name;
 	}

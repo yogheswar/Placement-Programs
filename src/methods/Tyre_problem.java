@@ -13,7 +13,6 @@ class car{
 	}
 }
 public class Tyre_problem {
-
 	public static void main(String[] args) {
 		Scanner sc=new Scanner(System.in);
 		int bike_no=sc.nextInt();
